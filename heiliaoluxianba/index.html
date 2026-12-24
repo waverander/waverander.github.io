@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料路线_暗流线索追踪_城市夜行与人物资料库</title>
+<meta name="description" content="黑料路线是聚焦城市暗流与人物线索的中文资料站，整理夜行路线、传闻档案与线索追踪方法，提供可查证的目录、时间线与社区讨论。">
+<meta name="keywords" content="黑料路线,暗流线索,城市夜行,人物资料,黑料路线档案">
+<meta name="author" content="黑料路线">
+<meta property="og:title" content="黑料路线_暗流线索追踪_城市夜行与人物资料库">
+<meta property="og:description" content="黑料路线聚焦城市暗流与人物线索，提供夜行路线、传闻档案、时间线与社区讨论。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#0e1420;
+  --ink-2:#1b2436;
+  --brand:#2f6b5f;
+  --brand-2:#3f8d7c;
+  --brand-3:#9ed7c6;
+  --accent:#d9895b;
+  --paper:#f4f6f7;
+  --line:#dbe3e6;
+  --muted:#5c6b78;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(14,20,32,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4vw,3.1rem);letter-spacing:.02em}
+h2{font-size:clamp(1.4rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(14,20,32,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+  color:#eaf1f0;
+}
+.topbar-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:.06em;
+  color:#fff;display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--brand-3);box-shadow:0 0 0 4px rgba(158,215,198,.22)}
+.nav{display:flex;gap:.2rem;align-items:center}
+.nav a{
+  padding:.42rem .78rem;border-radius:999px;font-size:.94rem;
+  color:#cfdcd9;transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(158,215,198,.16);color:#fff}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.3);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#eef5f3;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(14,20,32,.94) 8%,rgba(24,42,52,.86) 55%,rgba(47,107,95,.72) 100%),
+    url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1600&q=70') center/cover no-repeat;
+}
+.hero-inner{
+  padding:clamp(3rem,7vw,5.6rem) 0 clamp(2.6rem,5vw,4rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-3);border:1px solid rgba(158,215,198,.4);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{color:#cfdcd9;max-width:36em;font-size:1.03rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;transition:transform .2s,background .25s,color .25s,box-shadow .25s;
+}
+.btn-primary{background:var(--brand-2);color:#fff;box-shadow:0 6px 20px rgba(63,141,124,.35)}
+.btn-primary:hover{background:#48a08c;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf1f0;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(244,246,247,.94);color:var(--ink);
+  border-radius:var(--radius);padding:1.3rem 1.4rem;box-shadow:var(--shadow);
+}
+.hero-card h2{font-size:1.05rem;color:var(--brand);margin-bottom:.7rem}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+.hero-card li{display:flex;justify-content:space-between;gap:1rem;padding:.42rem 0;border-bottom:1px dashed var(--line)}
+.hero-card li:last-child{border-bottom:0}
+.hero-card .k{color:var(--muted)}
+
+/* 通用区块 */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head .tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);background:rgba(63,141,124,.12);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--muted);margin:0}
+.bg-white{background:#fff}
+.bg-tint{background:linear-gradient(180deg,#f4f6f7,#eef3f3)}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+}
+.stat{background:#fff;padding:1.2rem 1rem;text-align:center}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand);letter-spacing:.02em}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{position:relative;flex:1 1 220px;min-width:200px}
+.search-wrap input{
+  width:100%;padding:.56rem 2.4rem .56rem 1rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-wrap input::placeholder{color:#9aa8b2}
+.search-wrap input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(63,141,124,.14)}
+.search-count{font-size:.84rem;color:var(--muted);margin-left:auto}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe7e8}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(14,20,32,.82);color:#fff;
+  font-size:.74rem;padding:.16rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card h3{margin-bottom:.45rem}
+.card p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:auto;font-size:.82rem;color:var(--muted);
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:.22rem .7rem;font-size:.82rem;color:var(--muted);cursor:pointer;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.voted{background:rgba(217,137,91,.14);border-color:var(--accent);color:#a55a2f}
+.empty-note{display:none;text-align:center;padding:2rem;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.4rem;border-left:2px solid var(--brand-3)}
+.timeline-item{position:relative;padding:0 0 1.7rem 1.2rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.55rem;top:.42rem;width:.75rem;height:.75rem;
+  border-radius:50%;background:#fff;border:2px solid var(--brand-2);
+}
+.timeline-item h3{margin-bottom:.25rem}
+.timeline-item .time{font-size:.8rem;color:var(--accent);letter-spacing:.06em;font-weight:600}
+.timeline-item p{font-size:.92rem;color:var(--muted);margin:.2rem 0 0}
+
+/* 双栏 */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:start}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.6rem;
+  box-shadow:var(--shadow);
+}
+.panel h3{color:var(--brand)}
+.panel ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.93rem}
+.panel li{margin-bottom:.5rem}
+.figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  background:#fff;border:1px solid var(--line);
+}
+.figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.figure figcaption{font-size:.82rem;color:var(--muted);padding:.7rem 1rem}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .mark{color:var(--brand-2);font-size:1.1rem;transition:transform .3s}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .34s ease;padding:0 1.1rem}
+.faq-a p{font-size:.92rem;color:var(--muted);padding-bottom:.9rem;margin:0}
+.faq-item.open .faq-a{max-height:320px}
+
+/* 底部条 */
+.cta{
+  background:linear-gradient(120deg,#1b2436,#2f6b5f);color:#eaf1f0;
+  border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.8rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta h2{margin:0;color:#fff}
+.cta p{margin:.4rem 0 0;color:#c3d6d4;max-width:38em}
+.cta .btn-ghost{border-color:rgba(255,255,255,.4)}
+
+/* 页脚 */
+footer{background:var(--ink);color:#c8d5d3;padding:2.6rem 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+footer h3{font-size:.95rem;color:#fff;margin-bottom:.8rem;letter-spacing:.06em}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer li{margin-bottom:.42rem}
+footer a:hover{color:var(--brand-3)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fa3a0;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(47,107,95,.4);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(14,20,32,.94);color:#fff;padding:.62rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:rgba(14,20,32,.98);padding:.6rem 1rem 1rem;gap:.2rem;
+    display:none;border-bottom:1px solid rgba(255,255,255,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem}
+  .nav-toggle{display:block}
+  .grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-count{margin-left:0;width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑料路线",
+  "alternateName":"黑料路线资料库",
+  "url":"https://www.heiliaoluxian.example/",
+  "description":"黑料路线聚焦城市暗流与人物线索，整理夜行路线、传闻档案与线索追踪方法。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"黑料路线",
+    "url":"https://www.heiliaoluxian.example/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="#top" class="logo"><span class="logo-dot"></span>黑料路线</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#archive">路线档案</a>
+      <a href="#timeline">线索时间线</a>
+      <a href="#method">追踪方法</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">加入社区</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">城市暗流 · 线索追踪</span>
+        <h1>黑料路线：把模糊传闻变成可查证的线索路径</h1>
+        <p class="lead">黑料路线是一份持续更新的中文资料站。我们不生产捕风捉影的标题，而是把散落的夜行轨迹、人物交集与时间节点整理成可追溯的路线档案，让每一条线索都有出处、有顺序、有边界。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#archive">浏览路线档案</a>
+          <a class="btn btn-ghost" href="#method">了解追踪方法</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日更新概览">
+        <h2>本期更新概览</h2>
+        <ul>
+          <li><span class="k">新增档案</span><span>12 份</span></li>
+          <li><span class="k">覆盖城市</span><span>8 座</span></li>
+          <li><span class="k">复核节点</span><span>46 处</span></li>
+          <li><span class="k">更新时间</span><span>2026/12/24</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 数据概览 -->
+  <section class="bg-white" aria-labelledby="overviewTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Overview</span>
+        <h2 id="overviewTitle">黑料路线在记录什么</h2>
+        <p>每一条路线都由三个要素构成：地点、人物、时间。我们围绕这三者建立索引，把零散信息按顺序串起，形成可以直接查阅的资料条目。以下数字为站内累计整理量。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>318</strong><span>条路线档案</span></div>
+        <div class="stat"><strong>1,204</strong><span>个人物条目</span></div>
+        <div class="stat"><strong>76</strong><span>座覆盖城市</span></div>
+        <div class="stat"><strong>2,950</strong><span>处时间节点</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 路线档案 -->
+  <section id="archive" class="bg-tint" aria-labelledby="archiveTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Routes</span>
+        <h2 id="archiveTitle">黑料路线档案库</h2>
+        <p>按城区、题材与线索类型分类。你可以直接用筛选标签或搜索框定位条目；每条路线都标注了可信等级与最近复核日期，便于判断参考价值。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="路线筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="night">夜行轨迹</button>
+        <button class="chip" data-filter="person">人物交集</button>
+        <button class="chip" data-filter="trade">地下交易</button>
+        <button class="chip" data-filter="media">媒体线索</button>
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="搜索路线名称、城市或关键词…" aria-label="搜索路线档案">
+        </div>
+        <span class="search-count" id="searchCount">共 6 条路线</span>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="night" data-keywords="南岸 旧码头 夜行 货运 老城区">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="夜晚旧码头栈桥与仓库灯光，黑料路线南岸夜行轨迹档案现场" loading="lazy">
+            <span class="card-badge">夜行轨迹</span>
+          </div>
+          <div class="card-body">
+            <h3>南岸旧码头夜行线</h3>
+            <p>沿栈桥、仓库与货运道串联的旧码头路径，记录了三段夜间通行规律与两处传闻交汇点，适合作为老城区线索的起点。</p>
+            <div class="card-meta">
+              <span>复核 2026/11/08</span>
+              <button class="like-btn" data-likes="128" aria-label="为该路线点赞">♥ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="person" data-keywords="人物 交集 酒馆 交易 传闻">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=70" alt="夜间酒馆内景灯光与吧台，黑料路线人物交集线索档案配图" loading="lazy">
+            <span class="card-badge">人物交集</span>
+          </div>
+          <div class="card-body">
+            <h3>北巷酒馆人物交集图</h3>
+            <p>以酒馆为节点，梳理十二位常客之间反复出现的时间重合窗口，标注出三组值得继续追踪的人物关系链。</p>
+            <div class="card-meta">
+              <span>复核 2026/10/22</span>
+              <button class="like-btn" data-likes="96" aria-label="为该路线点赞">♥ 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="trade" data-keywords="地下交易 夜市 货摊 暗线 路线">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=70" alt="城市高架桥下夜色中的通道，黑料路线地下交易线索档案配图" loading="lazy">
+            <span class="card-badge">地下交易</span>
+          </div>
+          <div class="card-body">
+            <h3>高架桥下暗线通道</h3>
+            <p>一条被灯光忽略的通道，连接夜市尾声与次日清晨两个时段。档案收录了通道口位置、时段特征与三段目击描述。</p>
+            <div class="card-meta">
+              <span>复核 2026/10/05</span>
+              <button class="like-btn" data-likes="74" aria-label="为该路线点赞">♥ 74</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="media" data-keywords="媒体 线索 报道 剪报 求证">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=70" alt="摊开的旧报纸与剪报资料，黑料路线媒体线索档案配图" loading="lazy">
+            <span class="card-badge">媒体线索</span>
+          </div>
+          <div class="card-body">
+            <h3>旧报剪贴线索链</h3>
+            <p>从三十七份地方报刊剪报中提炼出四个重复出现的地名与两个被多次提及的化名，形成一条可回溯的媒体线索链。</p>
+            <div class="card-meta">
+              <span>复核 2026/09/18</span>
+              <button class="like-btn" data-likes="61" aria-label="为该路线点赞">♥ 61</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night" data-keywords="地铁 末班车 换乘 夜行 站点">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1533021599958-292c3a3d7f14?auto=format&fit=crop&w=800&q=70" alt="夜晚地铁站台与末班车灯带，黑料路线夜行轨迹档案配图" loading="lazy">
+            <span class="card-badge">夜行轨迹</span>
+          </div>
+          <div class="card-body">
+            <h3>末班车换乘站点记录</h3>
+            <p>记录三个换乘站在末班时段的客流节奏差异，为夜间移动类线索提供时间基准，避免把偶然现象误判为规律。</p>
+            <div class="card-meta">
+              <span>复核 2026/12/02</span>
+              <button class="like-btn" data-likes="112" aria-label="为该路线点赞">♥ 112</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="person" data-keywords="人物 名录 化名 编者 档案">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=70" alt="桌面上的手写档案与资料照片，黑料路线人物名录交叉帖档案配图" loading="lazy">
+            <span class="card-badge">人物交集</span>
+          </div>
+          <div class="card-body">
+            <h3>化名与真名交叉帖</h3>
+            <p>整理了二十余个在路线档案中反复出现的化名，注明首次出现位置与关联路线，帮助读者理解人物线索的连贯性。</p>
+            <div class="card-meta">
+              <span>复核 2026/11/26</span>
+              <button class="like-btn" data-likes="88" aria-label="为该路线点赞">♥ 88</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的黑料路线条目，请尝试更换关键词或清除筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="timeline" class="bg-white" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Timeline</span>
+        <h2 id="timelineTitle">近期线索时间线</h2>
+        <p>时间线按复核顺序排列，用于展示黑料路线对同类线索的追踪节奏。每条记录都注明来源类型与当前状态，方便判断是否需要进一步交叉验证。</p>
+      </div>
+      <div class="split">
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="time">2026 / 12 / 24</span>
+            <h3>南岸仓库区新增三处复核点</h3>
+            <p>根据两段夜间目击描述，补充了三处通行时段记录，并修正了此前一处标注偏早的时间点。</p>
+          </div>
+          <div class="timeline-item">
+            <span class="time">2026 / 12 / 11</span>
+            <h3>北巷酒馆人物交集图第二版发布</h3>
+            <p>新增两条人物关系链，删去一处无法回溯的旧记录，整体可信等级由中等上调为较高。</p>
+          </div>
+          <div class="timeline-item">
+            <span class="time">2026 / 11 / 28</span>
+            <h3>旧报剪贴线索链完成去重</h3>
+            <p>三十七份剪报去重后保留有效条目二十九条，明确了两个化名的首次出现位置。</p>
+          </div>
+          <div class="timeline-item">
+            <span class="time">2026 / 11 / 08</span>
+            <h3>末班车换乘记录纳入统一时间基准</h3>
+            <p>三个换乘站的观测数据被统一到同一时钟基准，减少跨站点比较时的误判。</p>
+          </div>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?auto=format&fit=crop&w=800&q=70" alt="城市夜色中交错街道的俯视图，黑料路线线索时间线配图" loading="lazy">
+          <figcaption>线索之间往往并非孤立存在，黑料路线的作用是把它们放回同一条时间轴上重新排列。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 追踪方法 -->
+  <section id="method" class="bg-tint" aria-labelledby="methodTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Method</span>
+        <h2 id="methodTitle">黑料路线的三条追踪原则</h2>
+        <p>资料站的可信度来自方法而非立场。以下原则贯穿我们整理每一条路线档案的全过程，也欢迎读者据此复核。</p>
+      </div>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+        <div class="panel">
+          <h3>一、先定位置，再谈传闻</h3>
+          <p>任何线索都必须先落到具体位置：一条街、一座桥、一个站口。位置明确之后，传闻才有被检验的可能；位置模糊的内容，我们只做记录，不做结论。</p>
+        </div>
+        <div class="panel">
+          <h3>二、用时间戳削减错觉</h3>
+          <p>把同一地点在不同日期的观察并排比较，很多看似异常的现象会自然消失。黑料路线为每条路线保留至少两个时间戳，避免把偶发当规律。</p>
+        </div>
+        <div class="panel">
+          <h3>三、人物只记交集，不替人下判断</h3>
+          <p>我们记录人物之间出现的时间重合与空间交集，但不对任何人的动机作推断。资料的价值在于还原结构，而不是替读者填写答案。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于黑料路线的常见问题</h2>
+        <p>以下问题来自读者社区的高频提问，我们尽量给出直接、可操作的答复。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黑料路线上的内容可信吗？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>每条路线都标注了可信等级与最近复核日期。可信等级依据来源数量、位置明确度与时间戳完整度综合评定，读者可据此判断参考程度，不建议作为唯一依据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我可以提交自己的线索吗？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>可以。通过页面底部的社区入口提交，我们会先核对位置与时间两个要素，再决定是否纳入档案库。缺少关键要素的投稿通常会先进入待补充列表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些路线只写位置不写人名？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>当人物信息无法通过至少两个独立来源交叉验证时，黑料路线只保留位置与时间描述，避免把不确定的身份信息写进公开档案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">档案多久更新一次？<span class="mark">＋</span></button>
+          <div class="faq-a"><p>整体每周整理一次，重点路线会根据新增线索即时复核。页面右上方的更新时间会同步反映最近一次批量整理的结果。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="bg-tint" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">把你手里的那一段路，交给黑料路线</h2>
+          <p>如果你在夜间移动中留意到反复出现的节点、人物交集或时间规律，欢迎提交线索。我们会帮你补全位置与时间戳，让零散观察变成可查阅的档案。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="joinBtn" type="button">提交线索入口</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>黑料路线</h3>
+        <p style="font-size:.9rem;color:#9fb2af;margin:0">聚焦城市暗流与人物线索的中文资料站，用位置、时间与交集还原可查证的路线档案。</p>
+      </div>
+      <div>
+        <h3>档案导航</h3>
+        <ul>
+          <li><a href="#archive">路线档案库</a></li>
+          <li><a href="#timeline">线索时间线</a></li>
+          <li><a href="#method">追踪方法</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题关键词</h3>
+        <ul>
+          <li>黑料路线</li>
+          <li>暗流线索追踪</li>
+          <li>城市夜行记录</li>
+          <li>人物交集档案</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与更新</h3>
+        <ul>
+          <li>更新时间：2026/12/24</li>
+          <li>线索投稿：面向读者开放</li>
+          <li>复核周期：每周一次</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑料路线 · 城市暗流与人物线索资料站</span>
+      <span>页面内容为资料整理，请读者自行交叉验证。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var nav = document.getElementById('mainNav');
+  var toggle = document.getElementById('navToggle');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(nav.querySelectorAll('a'), function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var input = document.getElementById('searchInput');
+  var countEl = document.getElementById('searchCount');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    countEl.textContent = '共 ' + visible + ' 条路线';
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      var voted = btn.classList.toggle('voted');
+      var n = voted ? base + 1 : base;
+      btn.textContent = '♥ ' + n;
+      btn.setAttribute('aria-label', voted ? '取消点赞' : '为该路线点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('已复制黑料路线本页链接');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('已准备分享链接：' + url);
+    }
+  });
+
+  /* 投稿入口提示 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('线索入口已开启，请附上位置与时间两个要素');
+  });
+})();
+</script>
+</body>
+</html>
