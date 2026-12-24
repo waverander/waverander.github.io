@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花精选大全_精选清单推荐_高效挑款指南</title>
+<meta name="description" content="探花精选大全提供分类清单、挑款要点与场景适配建议，帮助用户快速比对优劣，掌握挑选流程与避坑细节，获取实用的选品参考。">
+<meta name="keywords" content="探花精选大全,精选清单推荐,高效挑款指南">
+<meta name="theme-color" content="#123a5a">
+<link rel="canonical" href="https://www.tanhua-jingxuan.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "探花精选大全",
+  "url": "https://www.tanhua-jingxuan.example/",
+  "inLanguage": "zh-CN",
+  "description": "探花精选大全提供分类清单、挑款要点与场景适配建议，帮助用户快速比对优劣，掌握挑选流程与避坑细节。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "探花精选大全",
+    "url": "https://www.tanhua-jingxuan.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#123a5a;
+  --brand-2:#1c6f86;
+  --accent:#e07b39;
+  --accent-2:#f2a65a;
+  --ink:#16222c;
+  --muted:#5a6b78;
+  --line:#dbe4ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,58,90,.10);
+  --shadow-hover:0 16px 40px rgba(18,58,90,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2))}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--muted);
+  font-size:.95rem;transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8f1f6;color:var(--brand)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;color:var(--brand);font-size:1.1rem;
+}
+.nav-toggle:focus-visible{outline:3px solid rgba(28,111,134,.35)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(10,34,54,.94) 0%,rgba(18,58,90,.86) 42%,rgba(28,111,134,.72) 100%),
+    radial-gradient(circle at 78% 22%,rgba(224,123,57,.55),transparent 55%),
+    url("https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1600&q=60");
+  background-size:cover;background-position:center;
+}
+.hero-inner{padding:4.6rem 0 4rem;display:grid;gap:1.6rem;grid-template-columns:1.15fr .85fr;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4vw,3rem);letter-spacing:.5px;margin-bottom:.5em}
+.hero h1 span{color:var(--accent-2)}
+.hero p{color:#dbe8f1;max-width:56ch;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:600;border:1px solid transparent;transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,123,57,.36)}
+.btn-primary:hover{background:#cf6b2c;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(242,166,90,.7);outline-offset:2px}
+.hero-stats{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(6px);
+}
+.hero-stats dl{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin:0}
+.hero-stats dt{font-size:.82rem;color:#c6d9e6}
+.hero-stats dd{margin:.1rem 0 0;font-size:1.5rem;font-weight:700;color:#fff}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.4vw,2rem);color:var(--brand)}
+.section-head p{color:var(--muted)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand-2);background:#e6f2f7;border-radius:999px;padding:.22rem .8rem;margin-bottom:.7rem;font-weight:700;
+}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.8rem;box-shadow:var(--shadow);
+}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.4rem 1rem;font-size:.9rem;transition:all .22s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.tag:focus-visible{outline:3px solid rgba(28,111,134,.35);outline-offset:1px}
+.search-wrap{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;min-width:12rem;
+  font-size:.92rem;color:var(--ink);background:#f8fbfd;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(28,111,134,.15)}
+
+/* Cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#b9d3e1}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e7f0f5}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,58,90,.88);color:#fff;
+  font-size:.74rem;padding:.22rem .7rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0;color:var(--brand)}
+.card-body p{font-size:.92rem;color:var(--muted);margin:0}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;font-size:.82rem;color:#7c8d99}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#f2f7fa;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .75rem;font-size:.82rem;color:var(--muted);transition:all .2s;
+}
+.icon-btn:hover{background:#e6f2f7;color:var(--brand);border-color:#b9d3e1}
+.icon-btn:focus-visible{outline:3px solid rgba(28,111,134,.35)}
+.icon-btn[data-active="true"]{background:#fff2e8;border-color:var(--accent-2);color:#c25f1d}
+.icon-btn.liked[data-active="true"]{background:#ffeef1;border-color:#f0a8b6;color:#c2374f}
+
+/* Table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef6fa;color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr{transition:background .2s}
+tbody tr:hover{background:#f7fbfd}
+tbody tr:last-child td{border-bottom:none}
+td:first-child{font-weight:600;color:var(--brand)}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.steps li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:.95rem 1.1rem;box-shadow:0 4px 14px rgba(18,58,90,.06);
+  transition:transform .25s,box-shadow .25s;
+}
+.steps li:hover{transform:translateX(4px);box-shadow:0 10px 24px rgba(18,58,90,.12)}
+.steps strong{color:var(--brand);display:block;margin-bottom:.15rem}
+.steps span{font-size:.92rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(18,58,90,.06)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:600;color:var(--brand);font-size:.98rem;
+}
+.faq-q:focus-visible{outline:3px solid rgba(28,111,134,.3);outline-offset:-3px}
+.faq-q .mark{color:var(--accent);font-weight:700;transition:transform .25s}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease}
+.faq-item.open .faq-a{padding:0 1.1rem 1rem;max-height:320px}
+.faq-a p{margin:0;font-size:.93rem;color:var(--muted)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;text-align:center;
+  box-shadow:0 18px 40px rgba(18,58,90,.24);
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.9rem)}
+.cta p{color:#d6e6f0;max-width:60ch;margin-inline:auto}
+.cta-actions{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+
+/* Footer */
+.site-footer{background:#0d2b42;color:#c3d5e2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93aab9;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(13,43,66,.4);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;box-shadow:0 10px 24px rgba(13,43,66,.35);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--accent-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.4rem 0 3rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 12px 26px rgba(18,58,90,.12);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.7rem .8rem}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{flex:1;min-width:0}
+  section{padding:2.6rem 0}
+  .hero-stats dl{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .site-footer{padding-bottom:1rem}
+}
+@media (max-width:480px){
+  .hero-inner{padding:2.6rem 0 2.4rem}
+  .btn{padding:.65rem 1.2rem;font-size:.92rem}
+  .grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>探花精选大全</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#lists">精选清单</a></li>
+        <li><a href="#matrix">对比维度</a></li>
+        <li><a href="#method">挑款方法</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#ffe0c4">精选清单 · 挑款参考</span>
+        <h1>探花精选大全<span>让每一次挑款都更从容</span></h1>
+        <p>把繁杂的选项整理成可读、可比、可复用的清单，是“探花精选大全”想做的事。这里按场景、预算与使用频率重新组织条目，配上关键参数与取舍说明，帮助你在有限时间里做出清晰判断，而不是被冗长的列表淹没。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#lists">查看精选清单</a>
+          <a class="btn btn-ghost" href="#method">了解挑款方法</a>
+        </div>
+      </div>
+      <aside class="hero-stats" aria-label="平台概览数据">
+        <dl>
+          <div><dt>已整理清单</dt><dd>128 份</dd></div>
+          <div><dt>覆盖场景</dt><dd>36 类</dd></div>
+          <div><dt>对比维度</dt><dd>9 项</dd></div>
+          <div><dt>月度更新</dt><dd>4 次</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section id="lists">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">清单目录</span>
+        <h2>精选清单：按场景挑选，按需求筛选</h2>
+        <p>每份清单都标注了适用场景、时间投入与难度等级，你可以用标签筛选或直接搜索关键词，快速定位与自身情况接近的那一份。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <button class="tag" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag" data-filter="入门" aria-pressed="false">入门</button>
+        <button class="tag" data-filter="进阶" aria-pressed="false">进阶</button>
+        <button class="tag" data-filter="场景" aria-pressed="false">场景</button>
+        <div class="search-wrap">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索清单</label>
+          <input id="searchInput" type="search" placeholder="搜索清单名称或标签…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tags="入门 场景">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=60" alt="探花精选大全入门级清单示例图，展示简洁有序的挑选笔记" loading="lazy">
+            <span class="card-badge">入门首选</span>
+          </div>
+          <div class="card-body">
+            <h3>新手起步清单</h3>
+            <p>用最少条目建立判断框架，先明确使用频率与预算上限，再逐步补齐细节，避免一开始就陷入参数比较。</p>
+            <div class="card-meta">
+              <button class="icon-btn liked" data-like="128" aria-pressed="false" data-active="false">♡ <span>128</span></button>
+              <button class="icon-btn" data-fav="收藏" data-active="false">☆ 收藏</button>
+              <span>约 6 分钟读完</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="进阶 场景">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=800&q=60" alt="探花精选大全进阶级清单示例图，展示桌面上的比对表格与笔记" loading="lazy">
+            <span class="card-badge">深度对比</span>
+          </div>
+          <div class="card-body">
+            <h3>进阶比对清单</h3>
+            <p>把同类条目放在同一张表里逐项打分，重点关注稳定性、维护成本与长期使用体验这三个容易被忽略的维度。</p>
+            <div class="card-meta">
+              <button class="icon-btn liked" data-like="241" aria-pressed="false" data-active="false">♡ <span>241</span></button>
+              <button class="icon-btn" data-fav="收藏" data-active="false">☆ 收藏</button>
+              <span>约 9 分钟读完</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="场景">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=60" alt="探花精选大全场景型清单示例图，展示多人协作讨论挑选方案的画面" loading="lazy">
+            <span class="card-badge">多人协作</span>
+          </div>
+          <div class="card-body">
+            <h3>协作场景清单</h3>
+            <p>适合需要多人共同决策的情况，清单内置权重设置与意见记录区，让讨论有据可依，减少反复拉扯。</p>
+            <div class="card-meta">
+              <button class="icon-btn liked" data-like="96" aria-pressed="false" data-active="false">♡ <span>96</span></button>
+              <button class="icon-btn" data-fav="收藏" data-active="false">☆ 收藏</button>
+              <span>约 7 分钟读完</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="入门">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=60" alt="探花精选大全日常挑选清单示例图，展示计划本与标记笔" loading="lazy">
+            <span class="card-badge">高频使用</span>
+          </div>
+          <div class="card-body">
+            <h3>日常高频清单</h3>
+            <p>面向每天都会用到的条目，强调顺手程度与容错空间，把最常出现的三个小问题提前列成检查项。</p>
+            <div class="card-meta">
+              <button class="icon-btn liked" data-like="173" aria-pressed="false" data-active="false">♡ <span>173</span></button>
+              <button class="icon-btn" data-fav="收藏" data-active="false">☆ 收藏</button>
+              <span>约 5 分钟读完</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="进阶">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=60" alt="探花精选大全预算控制清单示例图，展示数据表格与计算器" loading="lazy">
+            <span class="card-badge">预算控制</span>
+          </div>
+          <div class="card-body">
+            <h3>预算分配清单</h3>
+            <p>把总预算拆成核心项与可调整项两部分，既守住关键支出，又给后续变化留出余地，减少中途推翻重来。</p>
+            <div class="card-meta">
+              <button class="icon-btn liked" data-like="132" aria-pressed="false" data-active="false">♡ <span>132</span></button>
+              <button class="icon-btn" data-fav="收藏" data-active="false">☆ 收藏</button>
+              <span>约 8 分钟读完</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="场景 进阶">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=60" alt="探花精选大全长期使用清单示例图，展示整洁的居家空间与收纳" loading="lazy">
+            <span class="card-badge">长期主义</span>
+          </div>
+          <div class="card-body">
+            <h3>长期使用清单</h3>
+            <p>以三年为观察周期，评估耐用性、替换成本与维护便利度，适合希望一次选到位、不频繁更换的使用习惯。</p>
+            <div class="card-meta">
+              <button class="icon-btn liked" data-like="208" aria-pressed="false" data-active="false">♡ <span>208</span></button>
+              <button class="icon-btn" data-fav="收藏" data-active="false">☆ 收藏</button>
+              <span>约 10 分钟读完</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" style="display:none;color:#5a6b78;margin-top:1.2rem">没有找到匹配的清单，试试更换关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <section id="matrix">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">对比维度</span>
+        <h2>九个维度，把“看起来差不多”拆开看</h2>
+        <p>挑选时最耗时间的往往不是信息太少，而是信息太散。下面这张对照表把常见维度的关注点、判断方式与易踩的坑放在一起，便于快速复核。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">探花精选大全九个对比维度对照表</caption>
+          <thead>
+            <tr><th scope="col">维度</th><th scope="col">关注点</th><th scope="col">判断方式</th><th scope="col">常见误区</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>使用频率</td><td>每周实际发生次数</td><td>记录一周真实使用</td><td>按“想要”而非“会用”估算</td></tr>
+            <tr><td>预算弹性</td><td>可浮动区间与上限</td><td>拆成核心项与可调项</td><td>只定总数不定结构</td></tr>
+            <tr><td>适配场景</td><td>主要使用环境的约束</td><td>列出三条硬性条件</td><td>忽略空间与配套限制</td></tr>
+            <tr><td>上手难度</td><td>熟悉所需的时间</td><td>看说明复杂度与学习曲线</td><td>把功能多等同于好用</td></tr>
+            <tr><td>维护成本</td><td>清洁、替换与保养</td><td>折算为每年支出</td><td>只看初次投入</td></tr>
+            <tr><td>稳定程度</td><td>长期表现是否一致</td><td>参考多周期反馈</td><td>只看短期体验</td></tr>
+            <tr><td>扩展余地</td><td>后续能否追加搭配</td><td>确认接口与规格通用性</td><td>一次选满不留空间</td></tr>
+            <tr><td>容错空间</td><td>出错后的补救方式</td><td>确认可退换或可调整项</td><td>假设一次就会选对</td></tr>
+            <tr><td>决策效率</td><td>需要比较的条目数量</td><td>先做减法再做比较</td><td>同时比对过多选项</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="container">
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=60" alt="探花精选大全四步挑款法的示意图，展示桌面上的清单与标记工具" loading="lazy">
+        </div>
+        <div>
+          <span class="eyebrow">挑款方法</span>
+          <h2>四步走完，清单就从“看看”变成“可执行”</h2>
+          <p>很多人收藏了大量清单，却始终没有真正用起来。原因通常不在清单本身，而在于缺少一个把清单落到具体选择的顺序。下面这四步，是“探花精选大全”在整理每一份清单时都会反复核对的结构。</p>
+          <ol class="steps">
+            <li><strong>第一步 · 明确边界</strong><span>先写下三条不可妥协的硬性条件，把它们当作筛子，不合条件的条目直接划掉，避免在无关选项上消耗注意力。</span></li>
+            <li><strong>第二步 · 排优先级</strong><span>把剩余维度按重要性排序，只保留前三项参与比较。超过三项的加权打分，往往会让结果变得模糊。</span></li>
+            <li><strong>第三步 · 小范围试用</strong><span>在条件允许的情况下先做一次小规模尝试，用真实反馈修正清单里的假设，比纸面对比更可靠。</span></li>
+            <li><strong>第四步 · 留出复核点</strong><span>决定之后按约定时间回看一次，把体验与当初的判断对照，逐步沉淀出属于自己的那份精选清单。</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于探花精选大全的常见疑问</h2>
+        <p>整理过程中被问得最多的几个问题，集中放在这里，方便快速查阅。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">精选清单多久更新一次？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常每月整理四次，逢季度会做一次结构性调整。更新主要针对已经不再适用的条目做替换，并补充新的场景说明，而不是简单增加数量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">清单条目都适合新手吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>并非全部。每份清单都标注了难度等级，从入门到进阶依次递增，建议先从标注“入门”的清单开始，建立基本判断框架后再看进阶内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以直接照搬清单里的选择吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>清单提供的是比较框架与判断线索，而不是统一答案。建议先用自己的硬性条件过滤一遍，再结合实际情况做最后取舍，这样结果会更贴合自身需求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何反馈清单中的错误或建议？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以通过页面下方的联系方式提交反馈，说明具体清单名称与问题位置。我们在核对后会及时修正，并在更新记录中标注修改说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>需要更贴近自身情况的清单建议</h2>
+        <p>把你的使用场景、预算范围与最在意的两三项条件告诉我们，我们会依据现有清单给出对应的筛选方向，帮助你缩短决策时间。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="mailto:hello@tanhua-jingxuan.example">发送咨询邮件</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>探花精选大全</h3>
+        <p style="font-size:.9rem;color:#a9c0d0">以清单的方式整理选择，以比较的方式降低犹豫。每一份清单都经过多轮核对，力求信息清晰、取舍明确。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#lists">精选清单</a></li>
+          <li><a href="#matrix">对比维度</a></li>
+          <li><a href="#method">挑款方法</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="mailto:hello@tanhua-jingxuan.example">hello@tanhua-jingxuan.example</a></li>
+          <li>更新频率：每月四次</li>
+          <li>内容核对：多轮复核</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 探花精选大全 · 所有清单均为整理与比较用途</span>
+      <span>最后更新：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchQuery = (!q) || text.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  document.querySelectorAll('.filter-bar .tag').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeFilter = btn.getAttribute('data-filter');
+      document.querySelectorAll('.filter-bar .tag').forEach(function(b){
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      var active = btn.getAttribute('data-active') === 'true';
+      if(active){
+        span.textContent = base;
+        btn.setAttribute('data-active','false');
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.textContent = '♡ ';
+      }else{
+        span.textContent = base + 1;
+        btn.setAttribute('data-active','true');
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.textContent = '♥ ';
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.getAttribute('data-active') === 'true';
+      if(active){
+        btn.setAttribute('data-active','false');
+        btn.textContent = '☆ 收藏';
+      }else{
+        btn.setAttribute('data-active','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，可在清单中随时回看');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+      .catch(function(){ fallbackCopy(url); });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
