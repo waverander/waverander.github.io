@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>追剧豆官网在线看_追剧豆影视剧集在线播放_追剧豆免费追剧平台</title>
+<meta name="description" content="追剧豆官网在线看，汇集热播剧集、综艺与电影，高清流畅、多端同步，提供剧单推荐与更新日历，追剧更省心。">
+<meta name="keywords" content="追剧豆官网在线看,追剧豆,在线追剧,剧集在线播放">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.zhuijudou.example/">
+<meta property="og:title" content="追剧豆官网在线看_追剧豆影视剧集在线播放">
+<meta property="og:description" content="追剧豆官网在线看，剧集《长夜灯火》《海岸线的针》等热播内容，更新日历与剧单推荐一页掌握。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4d8f;
+  --brand-2:#2f7ac6;
+  --brand-3:#0f2e5c;
+  --accent:#e86a3a;
+  --accent-soft:#ffe9e0;
+  --ink:#141f2f;
+  --ink-2:#3f4d61;
+  --line:#dbe4ef;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,32,55,.10);
+  --shadow-2:0 4px 14px rgba(20,32,55,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2);text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-3)}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:30% 70% 62% 38% / 45% 40% 60% 55%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+  box-shadow:var(--shadow-2);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.4rem .7rem;color:var(--brand-3);font-size:.95rem;
+}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-links a{
+  display:block;padding:.5rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--brand-3);text-decoration:none}
+.nav-links a.is-active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#122c53 0%,#1f4d8f 55%,#2f7ac6 100%);
+  color:#fff;padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:70%;
+  background:radial-gradient(circle at 50% 50%,rgba(232,106,58,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero-tag{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;padding:.35rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);margin-bottom:1rem;
+}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;margin:0 0 .9rem;font-weight:800}
+.hero p.lead{font-size:1.02rem;color:#dce8f7;margin:0 0 1.6rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(232,106,58,.38)}
+.btn-primary:hover{background:#f5794a;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats div{min-width:5.5rem}
+.hero-stats strong{display:block;font-size:1.45rem;font-weight:800;color:#fff}
+.hero-stats span{font-size:.82rem;color:#b9cee8}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(6,18,38,.45);
+  border:1px solid rgba(255,255,255,.25);transform:rotate(-1.2deg);
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover}
+
+/* ---------- sections ---------- */
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:1.9rem;max-width:62ch}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);
+  font-weight:700;text-transform:uppercase;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;font-weight:800;color:var(--brand-3);line-height:1.35}
+h3{font-size:1.06rem;margin:0 0 .45rem;font-weight:700;color:var(--ink)}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.97rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-3)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{position:relative;flex:1 1 220px;min-width:180px}
+.search-wrap input{
+  width:100%;padding:.6rem 2.4rem .6rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.93rem;color:var(--ink);
+}
+.search-wrap input::placeholder{color:#93a2b6}
+.search-wrap::after{content:"⌕";position:absolute;right:1rem;top:50%;transform:translateY(-52%);color:#93a2b6;font-size:1.1rem}
+
+/* drama grid */
+.grid-dramas{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d6ee}
+.card-media{position:relative;overflow:hidden;background:#e7eef7}
+.card-media img{aspect-ratio:4/3;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,46,92,.86);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.badge.hot{background:var(--accent)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-meta{font-size:.8rem;color:#7a8ba1;display:flex;gap:.6rem;flex-wrap:wrap}
+.card-text{font-size:.88rem;color:var(--ink-2);margin:0;flex:1}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.3rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .75rem;font-size:.83rem;color:var(--ink-2);transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand-3)}
+.act.liked{background:var(--accent-soft);border-color:#f3b6a0;color:#b8471f}
+.act.saved{background:#e6f1ff;border-color:#a9cbef;color:var(--brand-3)}
+.act.saved::before{content:"★";color:var(--brand-2)}
+.act.saved .star{display:none}
+.act .heart{color:#c9d5e3}
+.act.liked .heart{color:#e2562b}
+.empty-note{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);text-align:center;font-size:.93rem}
+
+/* calendar list */
+.schedule{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;list-style:none;margin:0;padding:0}
+.schedule li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:12px;
+  padding:1rem 1.15rem;transition:border-color .2s,box-shadow .2s;
+}
+.schedule li:hover{border-left-color:var(--accent);box-shadow:var(--shadow-2)}
+.schedule time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.schedule strong{display:block;margin:.25rem 0 .2rem;color:var(--brand-3)}
+.schedule span{font-size:.86rem;color:var(--ink-2)}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split-figure img{aspect-ratio:4/3;object-fit:cover}
+.feature-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.9rem}
+.feature-list li{display:flex;gap:.8rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;transition:transform .2s,box-shadow .2s}
+.feature-list li:hover{transform:translateX(4px);box-shadow:var(--shadow-2)}
+.dot{
+  flex:0 0 auto;width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;font-size:.85rem;font-weight:800;
+}
+.feature-list p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* info columns */
+.cols-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem}
+.info-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:transform .2s,box-shadow .2s}
+.info-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.info-card p{margin:.3rem 0 0;font-size:.9rem;color:var(--ink-2)}
+.info-card .num{font-size:1.5rem;font-weight:800;color:var(--brand-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-weight:700;color:var(--brand-3);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.97rem;
+}
+.faq-q:hover{background:#f7fbff}
+.faq-q .ico{transition:transform .25s;color:var(--accent);font-weight:800}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.9rem}
+.faq-item.open .faq-a{display:block}
+
+/* engagement strip */
+.strip{
+  background:linear-gradient(120deg,#122c53,#22589e);color:#fff;border-radius:22px;padding:2.2rem;
+  display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center;box-shadow:var(--shadow);
+}
+.strip p{color:#cfe0f4;margin:.4rem 0 0;font-size:.94rem}
+.strip-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#0d1c33;color:#b8c8dc;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p{font-size:.88rem;margin:.3rem 0;color:#a8bcd4}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.footer-links a{color:#b8c8dc;font-size:.88rem}
+.footer-links a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.7rem;justify-content:space-between;font-size:.82rem;color:#8ba2bd}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:#0d1c33;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{transform:none;max-width:560px}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .strip{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;gap:.2rem;
+    box-shadow:0 12px 24px rgba(20,32,55,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem;border-radius:10px}
+  .site-header .container{position:relative}
+  section{padding:2.6rem 0}
+  .hero{padding:3rem 0 3.2rem}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .strip{padding:1.6rem}
+}
+@media (max-width:480px){
+  .grid-dramas{grid-template-columns:1fr}
+  .logo{font-size:1.02rem}
+  .btn{padding:.65rem 1.1rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container">
+    <div class="nav-bar">
+      <a class="logo" href="#top" aria-label="追剧豆 首页">
+        <span class="logo-mark" aria-hidden="true">豆</span>
+        <span>追剧豆</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+      <nav aria-label="主导航">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#top" class="is-active">首页</a></li>
+          <li><a href="#dramas">热播剧集</a></li>
+          <li><a href="#calendar">更新日历</a></li>
+          <li><a href="#experience">观看体验</a></li>
+          <li><a href="#guide">追剧指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-tag">追剧豆官网在线看</span>
+          <h1>追剧豆官网在线看：热播剧集一页追完</h1>
+          <p class="lead">追剧豆把热播剧、独播网剧与周更综艺整理成清晰的剧集分区，打开网页即可在线观看。剧单持续更新，支持多端续播与清晰度切换，让追剧豆官网在线看的体验更干净、更省心。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#dramas">进入热播剧集</a>
+            <a class="btn btn-ghost" href="#calendar">查看更新日历</a>
+          </div>
+          <div class="hero-stats" aria-label="平台数据">
+            <div><strong>2,480+</strong><span>在架剧集</span></div>
+            <div><strong>96%</strong><span>夜间加载成功率</span></div>
+            <div><strong>每日 20:00</strong><span>集中更新时段</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="追剧豆官网在线看的剧集海报墙与播放界面示意" loading="eager" width="900" height="620">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="dramas">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Drama Picks</span>
+        <h2>热播剧集精选</h2>
+        <p>从都市悬疑到年代群像，追剧豆在线看专区按题材与口碑做了分区。输入剧名或选择标签即可快速筛选，点击点赞与收藏可即时记录你的喜好。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <label for="dramaSearch" class="skip">搜索剧集</label>
+          <input id="dramaSearch" type="search" placeholder="搜索剧名、题材或导演，如：悬疑" autocomplete="off">
+        </div>
+        <button class="chip is-active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="悬疑">悬疑</button>
+        <button class="chip" data-tag="都市">都市</button>
+        <button class="chip" data-tag="年代">年代</button>
+        <button class="chip" data-tag="轻喜剧">轻喜剧</button>
+      </div>
+
+      <div class="grid-dramas" id="dramaGrid">
+        <article class="card" data-tag="悬疑" data-title="长夜灯火 悬疑 导演 沈亦然">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="悬疑剧《长夜灯火》在追剧豆官网在线看的剧照" loading="lazy" width="600" height="450">
+            <span class="badge hot">独播</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜灯火</h3>
+            <div class="card-meta"><span>悬疑</span><span>36集</span><span>导演 沈亦然</span></div>
+            <p class="card-text">老城区停电夜里的连环谜案，以一支手电为线索串起三代人的秘密，周更两集。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">1284</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false"><span class="star" aria-hidden="true">☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="海岸线的针 都市 导演 白栖">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="都市情感剧《海岸线的针》在追剧豆在线看的场景剧照" loading="lazy" width="600" height="450">
+            <span class="badge">高分</span>
+          </div>
+          <div class="card-body">
+            <h3>海岸线的针</h3>
+            <div class="card-meta"><span>都市</span><span>28集</span><span>导演 白栖</span></div>
+            <p class="card-text">两位手工制衣师在滨海小城重逢，用一针一线缝合各自的旧日心结，全剧已完结。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">2107</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false"><span class="star" aria-hidden="true">☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="年代" data-title="青瓦巷口 年代 导演 方蔺">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=600&q=70" alt="年代剧《青瓦巷口》在追剧豆官网在线看的街景剧照" loading="lazy" width="600" height="450">
+            <span class="badge">口碑</span>
+          </div>
+          <div class="card-body">
+            <h3>青瓦巷口</h3>
+            <div class="card-meta"><span>年代</span><span>40集</span><span>导演 方蔺</span></div>
+            <p class="card-text">以八十年代一条老巷的裁缝铺为圆心，讲两代人如何在变动里守住手艺与体面。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">963</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false"><span class="star" aria-hidden="true">☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="轻喜剧" data-title="说好不加班 轻喜剧 导演 林屿舟">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=600&q=70" alt="轻喜剧《说好不加班》在追剧豆在线看中的办公室剧照" loading="lazy" width="600" height="450">
+            <span class="badge hot">正在热播</span>
+          </div>
+          <div class="card-body">
+            <h3>说好不加班</h3>
+            <div class="card-meta"><span>轻喜剧</span><span>24集</span><span>导演 林屿舟</span></div>
+            <p class="card-text">四名打工人的下班保卫战，笑点密集，每集结尾附一段三十秒的剧后小剧场。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">3521</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false"><span class="star" aria-hidden="true">☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="第七个雨夜 悬疑 导演 沈亦然">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=70" alt="悬疑剧《第七个雨夜》在追剧豆官网在线看的气氛剧照" loading="lazy" width="600" height="450">
+            <span class="badge">新上线</span>
+          </div>
+          <div class="card-body">
+            <h3>第七个雨夜</h3>
+            <div class="card-meta"><span>悬疑</span><span>20集</span><span>导演 沈亦然</span></div>
+            <p class="card-text">一场暴雨让小镇的监控集体失声，记者与法医在七天里追查同一桩旧案的真相。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">741</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false"><span class="star" aria-hidden="true">☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="午夜便利店 都市 导演 白栖">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="都市剧《午夜便利店》在追剧豆在线看中的夜戏剧照" loading="lazy" width="600" height="450">
+            <span class="badge">完结</span>
+          </div>
+          <div class="card-body">
+            <h3>午夜便利店</h3>
+            <div class="card-meta"><span>都市</span><span>32集</span><span>导演 白栖</span></div>
+            <p class="card-text">凌晨两点的收银台前，每位来客都带着一个说不出口的故事，单元结构、节奏轻快。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">1590</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false"><span class="star" aria-hidden="true">☆</span>收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配到相关剧集，试试更换关键词，或清空搜索后查看全部热播内容。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="calendar">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Update Calendar</span>
+        <h2>本周更新日历</h2>
+        <p>追剧豆官网在线看专区每晚 20:00 集中更新，周末增加综艺与电影专场。下表列出本周重点剧集的更新安排，方便提前安排时间。</p>
+      </div>
+      <ul class="schedule">
+        <li>
+          <time datetime="2026-12-21">周一 12-21</time>
+          <strong>《说好不加班》第 17—18 集</strong>
+          <span>轻喜剧 / 会员抢先 20 分钟，普通用户 20:20 解锁。</span>
+        </li>
+        <li>
+          <time datetime="2026-12-22">周二 12-22</time>
+          <strong>《长夜灯火》第 29 集</strong>
+          <span>悬疑 / 单集更新，结尾保留彩蛋线索。</span>
+        </li>
+        <li>
+          <time datetime="2026-12-23">周三 12-23</time>
+          <strong>《第七个雨夜》第 09—10 集</strong>
+          <span>悬疑 / 连续两集上线，可开启自动连播。</span>
+        </li>
+        <li>
+          <time datetime="2026-12-24">周四 12-24</time>
+          <strong>《青瓦巷口》重温专场</strong>
+          <span>年代 / 前 12 集限时免费开放，适合新观众补番。</span>
+        </li>
+        <li>
+          <time datetime="2026-12-25">周五 12-25</time>
+          <strong>《海岸线的针》导演剪辑版</strong>
+          <span>都市 / 新增 8 分钟未播片段，支持章节跳转。</span>
+        </li>
+        <li>
+          <time datetime="2026-12-26">周六 12-26</time>
+          <strong>周末影院 · 电影专场</strong>
+          <span>精选 6 部高分电影轮播，含独家幕后花絮。</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container">
+      <div class="split">
+        <div>
+          <span class="eyebrow">Viewing Experience</span>
+          <h2>追剧豆在线看的观看体验</h2>
+          <p style="color:var(--ink-2);margin:.2rem 0 0">网页端的核心目标是减少等待：打开即播、断点续看、剧集列表平铺。无论用手机、平板还是电脑访问，追剧豆官网在线看的布局都会按屏幕宽度自动重排，卡片与文字保持舒适间距。</p>
+          <ul class="feature-list">
+            <li><span class="dot" aria-hidden="true">1</span><div><h3>多端续播</h3><p>在手机看到第 12 集第 8 分钟，回到电脑端打开追剧豆即可从同一时间点继续。</p></div></li>
+            <li><span class="dot" aria-hidden="true">2</span><div><h3>清晰度自由切换</h3><p>提供流畅、高清、超清三档，弱网环境自动降档，减少卡顿与黑屏等待。</p></div></li>
+            <li><span class="dot" aria-hidden="true">3</span><div><h3>剧单与搜索并存</h3><p>既可按题材浏览剧单，也可直接搜索剧名或导演，结果即时刷新，无需跳转。</p></div></li>
+            <li><span class="dot" aria-hidden="true">4</span><div><h3>轻量页面</h3><p>首屏采用懒加载与图片压缩，移动网络下也能快速看到剧集封面与简介。</p></div></li>
+          </ul>
+        </div>
+        <figure class="split-figure">
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=900&q=70" alt="追剧豆官网在线看的多端播放与剧集列表界面示意" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="guide">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Watch Guide</span>
+        <h2>追剧豆使用指南</h2>
+        <p>初次使用追剧豆官网在线看，可以从下面三件事开始：先看更新日历锁定时间，再用剧集分区挑题材，最后用收藏夹统一管理进度。</p>
+      </div>
+      <div class="cols-3">
+        <article class="info-card">
+          <span class="num">01</span>
+          <h3>挑剧集</h3>
+          <p>在“热播剧集精选”里用标签筛选悬疑、都市、年代或轻喜剧，也可以直接输入剧名，页面会即时过滤出匹配卡片。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">02</span>
+          <h3>记进度</h3>
+          <p>点击剧集卡片下方的收藏按钮，即可把想追的内容加入收藏夹；再次点击取消收藏，状态会立刻在按钮上体现。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">03</span>
+          <h3>看直播式更新</h3>
+          <p>每周的更新日历会提前一天发布。追剧豆在线看专区会按集数顺序排列，播完自动进入下一集，不会错过彩蛋片段。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">04</span>
+          <h3>调整播放设置</h3>
+          <p>播放器支持倍速、字幕与画面比例调整。夜间观看可开启护眼模式，追剧豆的页面配色会同步降低亮度。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">05</span>
+          <h3>找回上次观看</h3>
+          <p>清理浏览器缓存前，登录账号即可保留观看记录与收藏列表，换设备后仍能从追剧豆官网在线看继续追完。</p>
+        </article>
+        <article class="info-card">
+          <span class="num">06</span>
+          <h3>反馈与建议</h3>
+          <p>播放异常或片源缺失，可在剧集页提交问题。平台会在 24 小时内核对片源并补充可用的清晰度线路。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>追剧豆官网在线看常见问题</h2>
+        <p>下面整理了用户最常提出的问题，点击标题即可展开查看答案。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">追剧豆官网在线看需要安装客户端吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。直接在浏览器打开追剧豆官网在线看页面即可开始播放，手机端同样支持，页面会随屏幕宽度自动适配。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么剧集更新时间和日历不一致？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>极端天气或片源审核会导致延迟，通常不超过 2 小时。遇到延迟时，更新日历会显示“待上线”状态，追剧豆会在片源就绪后第一时间放出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">追剧豆在线看的清晰度可以自己选择吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。播放器提供流畅、高清、超清三档，默认按当前网速自动匹配，也可在播放界面右下角手动切换并记住选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的剧集会保存在哪里？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>未登录时保存在当前浏览器本地，登录后与账号同步。清除浏览器数据前建议先登录，避免收藏与观看进度丢失。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈片源或播放问题？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在对应剧集页面点击反馈入口，填写剧名、集数与现象即可。平台会在 24 小时内复核并补充可用线路。</p></div>
+        </div>
+      </div>
+
+      <div class="strip" style="margin-top:2.4rem">
+        <div>
+          <h2 style="color:#fff;margin-bottom:.2rem">把追剧豆分享给一起追剧的人</h2>
+          <p>复制当前页面链接，发给朋友即可同步本周更新日历与热播剧单。</p>
+        </div>
+        <div class="strip-actions">
+          <button class="btn btn-primary" id="copyLink" type="button">复制页面链接</button>
+          <a class="btn btn-ghost" href="#dramas">再挑一部剧</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>追剧豆</h3>
+        <p>追剧豆官网在线看，聚合热播剧集、独播网剧与周更综艺，提供清晰的剧单分区与更新日历，让每一次追剧都从打开网页开始。</p>
+        <p>页面内容每日整理，剧集海报与剧照均用于展示说明。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#dramas">热播剧集精选</a></li>
+          <li><a href="#calendar">本周更新日历</a></li>
+          <li><a href="#experience">观看体验</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <p>剧集更新时段：每日 20:00 集中上线。</p>
+        <p>反馈处理：24 小时内复核片源与播放问题。</p>
+        <p>内容标签：悬疑 · 都市 · 年代 · 轻喜剧。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 追剧豆 追剧豆官网在线看 · 保留所有权利</span>
+      <span>关键词：追剧豆官网在线看 / 剧集在线播放 / 追剧豆</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.zhuijudou.example/#website",
+      "url":"https://www.zhuijudou.example/",
+      "name":"追剧豆官网在线看",
+      "alternateName":"追剧豆",
+      "description":"追剧豆官网在线看，聚合热播剧集、独播网剧与周更综艺，提供剧单筛选与更新日历。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.zhuijudou.example/#organization"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.zhuijudou.example/#organization",
+      "name":"追剧豆",
+      "url":"https://www.zhuijudou.example/",
+      "description":"追剧豆是一个面向中文用户的剧集在线观看与追剧日程整理平台。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"追剧豆官网在线看需要安装客户端吗？","acceptedAnswer":{"@type":"Answer","text":"不需要，浏览器直接打开追剧豆官网在线看页面即可播放，手机端同样支持。"}},
+        {"@type":"Question","name":"追剧豆在线看的清晰度可以自己选择吗？","acceptedAnswer":{"@type":"Answer","text":"可以，提供流畅、高清、超清三档，默认自动匹配网速，也可手动切换。"}},
+        {"@type":"Question","name":"收藏的剧集会保存在哪里？","acceptedAnswer":{"@type":"Answer","text":"未登录时保存在浏览器本地，登录后与账号同步。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* 当前导航高亮 */
+  var sections=['top','dramas','calendar','experience','guide','faq'];
+  var navAnchors=Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  function updateActive(){
+    var y=window.scrollY+120;
+    var current='top';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.offsetTop<=y) current=id;
+    });
+    navAnchors.forEach(function(a){
+      a.classList.toggle('is-active',a.getAttribute('href')==='#'+current);
+    });
+  }
+  window.addEventListener('scroll',updateActive,{passive:true});
+  updateActive();
+
+  /* 剧集筛选 + 搜索 */
+  var grid=document.getElementById('dramaGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('dramaSearch');
+  var emptyNote=document.getElementById('emptyNote');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var text=(card.getAttribute('data-title')+' '+card.textContent).toLowerCase();
+      var matchTag=(activeTag==='全部')||tag===activeTag;
+      var matchQuery=!q||text.indexOf(q)>-1;
+      var show=matchTag&&matchQuery;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');});
+      chip.classList.add('is-active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl=likeBtn.querySelector('.count');
+      var num=parseInt(countEl.textContent,10);
+      var liked=likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+      countEl.textContent=liked?num+1:num-1;
+      showToast(liked?'已点赞这部剧':'已取消点赞');
+      return;
+    }
+    var saveBtn=e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+      showToast(saved?'已加入收藏夹':'已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqList=document.getElementById('faqList');
+  faqList.addEventListener('click',function(e){
+    var btn=e.target.closest('.faq-q');
+    if(!btn) return;
+    var item=btn.parentElement;
+    var open=item.classList.toggle('open');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给朋友吧');
+      },function(){
+        showToast('复制失败，请手动长按地址栏复制');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
